@@ -1,0 +1,57 @@
+[2025-08-24 15:25:24] INFO in Startup: Application starting
+[2025-08-24 15:25:24] INFO in Export: Successfully exported 3 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 15:25:33] INFO in Export: Successfully exported 3 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 15:25:33] INFO in Shutdown: Application closed successfully
+[2025-08-24 16:32:55] INFO in Startup: Application starting
+[2025-08-24 16:32:55] INFO in Import: Successfully imported 3 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:33:00] INFO in Export: Successfully exported 3 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:33:00] INFO in Shutdown: Application closed successfully
+[2025-08-24 16:33:07] INFO in Startup: Application starting
+[2025-08-24 16:33:07] INFO in Import: Successfully imported 3 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:33:11] INFO in Export: Successfully exported 3 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:33:11] INFO in Shutdown: Application closed successfully
+[2025-08-24 16:35:18] INFO in Startup: Application starting
+[2025-08-24 16:35:18] INFO in Import: Successfully imported 3 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:35:20] INFO in Export: Successfully exported 3 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:35:20] INFO in Shutdown: Application closed successfully
+[2025-08-24 16:37:15] INFO in Startup: Application starting
+[2025-08-24 16:37:15] INFO in Import: Successfully imported 3 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:37:45] INFO in Export: Successfully exported 4 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:37:45] INFO in Shutdown: Application closed successfully
+[2025-08-24 16:40:13] INFO in Startup: Application starting
+[2025-08-24 16:40:13] INFO in Import: Successfully imported 4 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:40:18] INFO in Export: Successfully exported 4 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:40:18] INFO in Shutdown: Application closed successfully
+[2025-08-24 16:40:20] INFO in Startup: Application starting
+[2025-08-24 16:40:21] INFO in Import: Successfully imported 4 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:41:14] INFO in Export: Successfully exported 5 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:41:14] INFO in Shutdown: Application closed successfully
+[2025-08-24 16:44:05] INFO in Startup: Application starting
+[2025-08-24 16:44:05] INFO in Import: Successfully imported 5 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:44:16] INFO in Export: Successfully exported 4 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:44:16] INFO in Shutdown: Application closed successfully
+[2025-08-24 16:44:18] INFO in Startup: Application starting
+[2025-08-24 16:44:18] INFO in Import: Successfully imported 4 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:44:46] INFO in Export: Successfully exported 4 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:44:46] INFO in Shutdown: Application closed successfully
+[2025-08-24 16:45:01] INFO in Startup: Application starting
+[2025-08-24 16:45:01] INFO in Import: Successfully imported 4 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:52:20] INFO in Startup: Application starting
+[2025-08-24 16:52:20] INFO in Import: Successfully imported 4 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:52:25] INFO in Export: Successfully exported 4 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\todos_export_20250824_165223.txt
+[2025-08-24 16:52:27] INFO in Export: Successfully exported 4 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:52:27] INFO in Shutdown: Application closed successfully
+[2025-08-24 16:52:37] INFO in Startup: Application starting
+[2025-08-24 16:52:37] INFO in Import: Successfully imported 4 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:52:54] INFO in Export: Successfully exported 5 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:52:54] INFO in Shutdown: Application closed successfully
+[2025-08-24 16:53:10] INFO in Startup: Application starting
+[2025-08-24 16:53:10] INFO in Import: Successfully imported 5 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:53:12] INFO in Export: Successfully exported 5 todos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 16:53:12] INFO in Shutdown: Application closed successfully
+[2025-08-24 18:48:56] INFO in Startup: Application starting
+[2025-08-24 18:48:56] INFO in Import: Successfully imported 5 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 19:26:12] INFO in Startup: Application starting
+[2025-08-24 19:26:12] INFO in Import: Successfully imported 5 todos from C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 19:26:17] INFO in Export: Successfully exported 5 ToDos to C:\Users\safira\RiderProjects\ToDoListApp\ToDoListApp\bin\Debug\net6.0-windows\Data\todos.txt
+[2025-08-24 19:26:17] INFO in Shutdown: Application closed successfully
